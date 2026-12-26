@@ -1,9 +1,9 @@
 {
     "packageName":  "local.wb.probe954",
-    "versionName":  "1.6.2",
-    "versionCode":  9,
-    "apkUrl":  "https://raw.githubusercontent.com/shierbd/yibu-releases/main/probe-9.54-1.6.2-online.apk",
-    "apkSha256":  "1e1ad7699832cfa5d22ff160480c977be265150c3f96930943d7431975dd9cf8",
+    "versionName":  "1.6.6",
+    "versionCode":  13,
+    "apkUrl":  "https://raw.githubusercontent.com/shierbd/yibu-releases/main/probe-9.54-1.6.6-online.apk",
+    "apkSha256":  "805e060f2d8678041cfbfcc27871b1f9b8d5af0a308e85c2f395363cf9787a4a",
     "signingCertSha256":  "07e6b47a57520afc92df1b156486bec28e05c1d3a042aacff60e6ae085607b1f",
     "publishedAt":  "2026-12-27T00:00:00Z"
 }
